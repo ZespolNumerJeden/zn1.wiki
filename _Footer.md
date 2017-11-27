@@ -1,0 +1,1 @@
+![logo](https://github.com/ZespolNumerJeden/zn1/blob/master/WIKI/graphic/logo3_mini.png)
