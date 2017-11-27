@@ -1,0 +1,1 @@
+![Apka mobilna](https://github.com/ZespolNumerJeden/zn1/blob/master/WIKI/UI/Mobile/Apk/layout_scan.png)
