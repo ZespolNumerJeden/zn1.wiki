@@ -1,4 +1,0 @@
-![logo](https://github.com/ZespolNumerJeden/zn1/blob/master/WIKI/graphic/logo3_mini.png)<br/>Celem projektu jest wytworzenie aplikacji wspierających zarządzanie obecnością użytkowników konferencji [„Ogarnij Agile”](http://ogarnij-agile-dev.azurewebsites.net/) wraz z dokumentacją techniczną.<br/>
-W celu pełnej obsługi konferencji wytworzona zostanie aplikacja webowa oraz mobilna.<br/>Aplikacja webowa ma na celu umożliwienie rejestracji przez osobę zainteresowaną wzięciem udziału w konferencji (słuchacz/użytkownik) i wygenerowania biletu słuchacza, na którym umieszczony będzie kod kreskowy.<br/>Aplikacja mobilna ma na celu umożliwienie organizatorowi sprawdzenia biletu poprzez zeskanowanie kodu kreskowego.
-
-[Strona WWW](http://ogarnij-agile-dev.azurewebsites.net/)
